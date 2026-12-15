@@ -86,16 +86,16 @@ dev = [
 
 [[package]]
 name = "boto3"
-version = "1.43.105"
+version = "1.44.23"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "botocore" },
     { name = "jmespath" },
     { name = "s3transfer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/75/46/d8c87ada70a7647fb3d206c7f19eafca3580a0ae4c06d62da539a1ee1207/boto3-1.43.105.tar.gz", hash = "sha256:e51260aed9cc1474778b5488bc6f97ad28f27a0a7002f4bbaaf8191aff1422ea", size = 112682, upload-time = "2026-09-29T19:37:40.784Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3a/94/f7e2a3f9fa00a4e25d2e7be96ae13748c354713e88646a3d53295d009742/boto3-1.44.23.tar.gz", hash = "sha256:9f0b1f57a34c8d134fd2ad8913c143c9e9ba472cbe32259ae0a19b0fe67b003e", size = 113882, upload-time = "2026-12-10T20:18:23.209Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/bc/8e/0310a37ff609529dab9153cbc9fd0b66c685364d741bb6d1ae31134b728e/boto3-1.43.105-py3-none-any.whl", hash = "sha256:b8b6236ae7fe2724eee608c9b0649afbb86f0ec98158f39f67e64e678ec47499", size = 140042, upload-time = "2026-09-29T19:37:39.415Z" },
+    { url = "https://files.pythonhosted.org/packages/17/22/3ae62a38bd9a4399f3e52ad131548c0c5bf2f93ea1525aa2d5cce0529630/boto3-1.44.23-py3-none-any.whl", hash = "sha256:f26832f5e8cc798122c6933390256bf08c741e3b28ec58054dad1947b0d2364f", size = 140848, upload-time = "2026-12-10T20:18:21.659Z" },
 ]
 
 [[package]]
@@ -553,16 +553,16 @@ ssm = [
 
 [[package]]
 name = "botocore"
-version = "1.43.105"
+version = "1.44.23"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jmespath" },
     { name = "python-dateutil" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2b/30/668f3c0533a440787e212cf56404cb6ec234ae8e6baf97fe17329d512d88/botocore-1.43.105.tar.gz", hash = "sha256:afb3e7706b123ab069d1c34571ca1fdf82528a48425574fe4693df3d039d503f", size = 16263910, upload-time = "2026-09-29T19:37:36.456Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7a/a0/ae8430c1282830e1e8dc23f34f56b15325389fec8ee0e975b44513c1b576/botocore-1.44.23.tar.gz", hash = "sha256:839b05f77d46b7c2fda003c7274ae55bc3751516ad6213b707abf1687c3a6f4b", size = 17889125, upload-time = "2026-12-10T20:18:18.268Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f3/94/50923cd46840e4d2b56cad1dcf5008fb20c099b04b2d93d32231f2d0bfaa/botocore-1.43.105-py3-none-any.whl", hash = "sha256:7abd19e1ef2c5e4a0314ca493fa7cebefabe33e559d7dd570fe2432a5431e6ec", size = 15958067, upload-time = "2026-09-29T19:37:33.373Z" },
+    { url = "https://files.pythonhosted.org/packages/60/8a/c4f06447ec238413a350937f96ad88bd00f2b820a70a0e5a98f7a6f9f7b5/botocore-1.44.23-py3-none-any.whl", hash = "sha256:881ae605df66fd9e45da8c8147ca20807a553bdf253da7432321db5c51b4bac8", size = 17595107, upload-time = "2026-12-10T20:18:14.812Z" },
 ]
 
 [[package]]
@@ -4832,7 +4832,7 @@ wheels = [
 
 [[package]]
 name = "pulumi"
-version = "3.266.0"
+version = "3.280.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "debugpy" },
@@ -4849,49 +4849,49 @@ dependencies = [
     { name = "typing-extensions" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/18/e3/6ada9b279fe99e7a80cc148c591e2f6a212856be93507c451a131b33be45/pulumi-3.266.0-py3-none-any.whl", hash = "sha256:028cb8d54b7df7863666b39ac60342402c6ac6f2c253d1911403b3dcf649b07d", size = 426522, upload-time = "2026-09-30T11:34:11.926Z" },
+    { url = "https://files.pythonhosted.org/packages/fa/42/be2cc50f0bd57bd5150e1fb0e8209c92d357fce2d0c0176ce4277c44405a/pulumi-3.280.0-py3-none-any.whl", hash = "sha256:8f4378da630b04b6635cd1bd40086e63188b06c4a2a69cfcf61074e822526971", size = 470955, upload-time = "2026-12-09T13:39:39.737Z" },
 ]
 
 [[package]]
 name = "pulumi-aws"
-version = "7.48.0"
+version = "7.56.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
     { name = "pulumi" },
     { name = "semver" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fd/2e/71793b88112c9aba54eedf180849459b3045896a09ab5591f82047d2c164/pulumi_aws-7.48.0.tar.gz", hash = "sha256:00b006d2ac249126366caa1c57ac3eb3adfd2be17d73194ebae6b43d7505b85a", size = 9686154, upload-time = "2026-09-22T14:34:37.79Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6f/76/98f3f125fd11d2e3c4e4f15659744d5192d7d7343ecd179310a54ff46a98/pulumi_aws-7.56.0.tar.gz", hash = "sha256:75e6d839488d106e73929d826db291b43a7ec835716dde3d30f1ff56970aef2a", size = 10276563, upload-time = "2026-12-07T18:40:09.37Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/40/d3/5f0b9c6605ebc910617ab786c62a0b15622cee2edbd18e7a44737020d08d/pulumi_aws-7.48.0-py3-none-any.whl", hash = "sha256:e6732f11f2a79f76e0b14ffff61552f9661860847cfe22c9ec99a9e9a08f2242", size = 12896659, upload-time = "2026-09-22T14:34:34.532Z" },
+    { url = "https://files.pythonhosted.org/packages/a9/53/31cbc1f599011613d3dd7169e9161b0df2b97b16c6a47de08e43c76e849a/pulumi_aws-7.56.0-py3-none-any.whl", hash = "sha256:7b4cc32dca1645d02296d6785e532278210b7cdd34442936a5789faafa6a4103", size = 13531295, upload-time = "2026-12-07T18:40:05.98Z" },
 ]
 
 [[package]]
 name = "pulumi-aws-native"
-version = "1.81.0"
+version = "1.89.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "parver" },
+    { name = "packaging" },
     { name = "pulumi" },
     { name = "semver" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/06/84/23578c99f0a311075bc2b32a8e2169288a4663dea2f1f7de244a7da5d99d/pulumi_aws_native-1.81.0.tar.gz", hash = "sha256:74d58ae546f05bbd525e592546e9d80401526311fd5cb62b4ce85473a75a1f22", size = 9956277, upload-time = "2026-09-28T06:50:12.494Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/be/c1/ad779d5eb5953494306dc5a2ad9d3fd421089490600d8259271b59ab21bf/pulumi_aws_native-1.89.0.tar.gz", hash = "sha256:cb48d0693b0936e26a3357a8b7da76682f5cc844b0a1e8022f7f505f524fe6d2", size = 11040717, upload-time = "2026-12-07T12:27:19.786Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/17/e6/a459193d7daae3642c6ab367af2c46aa33e893813f67a423a17c5a50d7ad/pulumi_aws_native-1.81.0-py3-none-any.whl", hash = "sha256:ff25e25d5bcd6bc1072320ffb9e8cde0a88cbb1a4d11287b2073ef5bff8c377a", size = 14190298, upload-time = "2026-09-28T06:50:09.438Z" },
+    { url = "https://files.pythonhosted.org/packages/01/49/863e045749fd94cbd14c300d358db6933f87e937ddc158a52fdf3276895b/pulumi_aws_native-1.89.0-py3-none-any.whl", hash = "sha256:7e613ea9714a8378d83977cfbf4095f7a7ba197153c4c72e4d98ceb889221aaf", size = 15781739, upload-time = "2026-12-07T12:27:16.62Z" },
 ]
 
 [[package]]
 name = "pulumi-command"
-version = "1.2.1"
+version = "1.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "parver" },
+    { name = "packaging" },
     { name = "pulumi" },
     { name = "semver" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/cf/56/b7f66c9d2e4536b24a5bbe4e743093c7cdd689343d86f020419f4897a88d/pulumi_command-1.2.1.tar.gz", hash = "sha256:cbc9281a6571701ac5db598dac0246a058875b62f28c40c7cc0fcdc36898918d", size = 33022, upload-time = "2026-03-04T00:23:25.84Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/eb/6d/68fc0968d107c1744a33078432cf402a153f2c3fd7b6d87fd14bdff58c14/pulumi_command-1.3.0.tar.gz", hash = "sha256:53c639da07c55e82ea033e1cd4ed0f8ba93cc88f690cccabb7a4407e8755d7e9", size = 32862, upload-time = "2026-10-29T12:20:41.216Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fa/ce/1e5f30f868ba0827ca3311b0b171b12606e30c05e864714764d8d943fef1/pulumi_command-1.2.1-py3-none-any.whl", hash = "sha256:c7e465338e4363f114ddff99ee249260c7770ef4451b970ab51f7e8a37c9b030", size = 36861, upload-time = "2026-03-04T00:23:24.571Z" },
+    { url = "https://files.pythonhosted.org/packages/01/2c/25be56f15358b72e86f5415d3a63a5d53956b41382078c196fca2264764f/pulumi_command-1.3.0-py3-none-any.whl", hash = "sha256:7cd2d4c26bcdbde6ba324321aa7b07081cbf2a01fb80e5dab0e986ee3089c21e", size = 36663, upload-time = "2026-10-29T12:20:40.139Z" },
 ]
 
 [[package]]
