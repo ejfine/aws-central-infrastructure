@@ -6,11 +6,13 @@
 # but if the change should be shared with other projects, please backport it to the template repo.
 # =====================================================================================================
 import logging
+from functools import partial
 
 from ephemeral_pulumi_deploy import run_cli
 from pulumi.automation import ConfigValue
 
 from .program import pulumi_program
+from .workload_aws_profiles import workload_aws_profile_roles
 
 logger = logging.getLogger(__name__)
 
@@ -29,7 +31,12 @@ def generate_stack_config() -> dict[str, str | ConfigValue]:
 
 
 def main() -> None:
-    run_cli(stack_config=generate_stack_config(), pulumi_program=pulumi_program)
+    stack_config = generate_stack_config()
+    run_cli(
+        stack_config=stack_config,
+        pulumi_program=pulumi_program,
+        aws_profile_roles=partial(workload_aws_profile_roles, stack_config=stack_config),
+    )
 
 
 if __name__ == "__main__":

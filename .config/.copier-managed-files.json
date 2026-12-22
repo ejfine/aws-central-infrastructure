@@ -203,6 +203,7 @@
         "src/aws_central_infrastructure/iac_management/lib/program.py",
         "src/aws_central_infrastructure/iac_management/lib/pulumi_bootstrap.py",
         "src/aws_central_infrastructure/iac_management/lib/pulumi_deploy.py",
+        "src/aws_central_infrastructure/iac_management/lib/workload_aws_profiles.py",
         "src/aws_central_infrastructure/iac_management/lib/workload_params.py",
         "src/aws_central_infrastructure/identity_center/__init__.py",
         "src/aws_central_infrastructure/identity_center/cloud_courier_permissions.py",
@@ -224,7 +225,9 @@
         "tests/unit/github_repos/test_review_exemptions.py",
         "tests/unit/github_repos/test_teams.py",
         "tests/unit/iac_management/__init__.py",
-        "tests/unit/iac_management/test_oidc_assume_role_policy.py"
+        "tests/unit/iac_management/test_oidc_assume_role_policy.py",
+        "tests/unit/iac_management/test_pulumi_bootstrap.py",
+        "tests/unit/iac_management/test_workload_aws_profiles.py"
       ]
     }
   ]
