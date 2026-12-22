@@ -45,7 +45,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "boto3", specifier = "==1.44.7" },
-    { name = "ephemeral-pulumi-deploy", specifier = ">=0.0.9" },
+    { name = "ephemeral-pulumi-deploy", specifier = ">=0.0.10" },
     { name = "lab-auto-pulumi", specifier = ">=0.7.0" },
     { name = "pulumi", specifier = ">=3.280.0" },
     { name = "pulumi-aws", specifier = ">=7.58.0" },
