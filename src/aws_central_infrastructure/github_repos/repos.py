@@ -148,6 +148,15 @@ def create_repo_configs(configs: list[GithubRepoConfig]):
     )
     configs.append(
         GithubRepoConfig(
+            name="copier-generic-project",
+            description="A copier template for general-purpose repositories that don't fit a more specific template",
+            review_exempt_teams=["super-maintainers"],
+            delete_branch_on_merge=False,
+            visibility="public",
+        )
+    )
+    configs.append(
+        GithubRepoConfig(
             name="biotasker",
             description="Track tasks for biological experiments with non-deterministic timelines",
             review_exempt_teams=["super-maintainers"],
