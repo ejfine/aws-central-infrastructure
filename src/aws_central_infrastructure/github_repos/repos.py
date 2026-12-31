@@ -157,6 +157,15 @@ def create_repo_configs(configs: list[GithubRepoConfig]):
     )
     configs.append(
         GithubRepoConfig(
+            name="copier-dotnet-plugin-template",
+            description="A copier template for .NET plugins that are built as DLLs and loaded by a host application",
+            review_exempt_teams=["super-maintainers"],
+            delete_branch_on_merge=False,
+            visibility="public",
+        )
+    )
+    configs.append(
+        GithubRepoConfig(
             name="biotasker",
             description="Track tasks for biological experiments with non-deterministic timelines",
             review_exempt_teams=["super-maintainers"],

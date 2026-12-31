@@ -42,6 +42,7 @@ def define_team_configs(
                 "copier-nuxt-static-aws": "push",
                 "copier-vue-package-template": "push",
                 "copier-generic-project": "push",
+                "copier-dotnet-plugin-template": "push",
             },
         )
     )
